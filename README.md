@@ -85,13 +85,6 @@ La aplicación combina listeners de propiedades observables (addListener sobre t
 ## Usabilidad
 
 ### Reparto de acciones (U1 – U3)
-- **Menú principal (U1):** *Archivo* va el primero y *Ayuda* el último. *Nuevo libro…* lleva puntos suspensivos porque abre un diálogo para pedir datos, hay un separador antes de *Salir* y se muestran los atajos *Ctrl+N* y *Ctrl+Q*. En el menú *Libro*, las opciones que no aplican en ese momento (*Prestar* o *Devolver*) se dejan deshabilitadas en lugar de ocultarlas.
-- **Menú contextual (U2):** al hacer clic derecho sobre la lista aparece *Eliminar* para el libro seleccionado, y queda deshabilitada cuando no hay ningún libro seleccionado.
-- **Distribución sin duplicar y ayuda visible (U3):** cada acción está en un único lugar: las generales en *Archivo* y *Ayuda*, *Prestar* y *Devolver* en *Libro*, y *Eliminar* en el menú contextual. En la ficha de la derecha se indica al usuario dónde encontrar estas acciones.
-
-## Usabilidad
-
-### Reparto de acciones (U1 – U3)
 - Menú principal (U1): Archivo va el primero y Ayuda el último. Nuevo libro… lleva puntos suspensivos porque abre un diálogo para pedir datos, hay un separador antes de Salir y se muestran los atajos Ctrl+N y Ctrl+Q. En el menú Libro, las opciones que no aplican en ese momento (Prestar o Devolver) se dejan deshabilitadas en lugar de ocultarlas.
 - Menú contextual (U2): al hacer clic derecho sobre la lista aparece Eliminar para el libro seleccionado, y queda deshabilitada cuando no hay ningún libro seleccionado.
 - Distribución sin duplicar y ayuda visible (U3): cada acción está en un único lugar: las generales en Archivo y Ayuda, Prestar y Devolver en Libro, y Eliminar en el menú contextual. En la ficha de la derecha se indica al usuario dónde encontrar estas acciones.
