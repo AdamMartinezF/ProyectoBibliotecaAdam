@@ -1,6 +1,6 @@
 # Proyecto Biblioteca — Desarrollo de Interfaces (2.º DAM)
 
-Aplicación que simula el funcionamiento de una biblioteca en Java y JavaFX usando el patron Modelo Vista Controlador para gestionar el catálogo en memoria de una biblioteca. Permite muchas funcionalidades.
+Aplicación que simula el funcionamiento de una biblioteca en Java y JavaFX usando el patron Modelo Vista Controlador para gestionar el catálogo en memoria de una biblioteca. Permite multiples funcionalidades como guardar libros, eliminarlos, simular un prestamo o la devolucion, etc....
 
 ---
 
