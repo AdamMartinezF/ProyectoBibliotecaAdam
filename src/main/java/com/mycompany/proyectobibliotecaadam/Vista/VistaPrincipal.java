@@ -256,17 +256,42 @@ public class VistaPrincipal {
         etiquetaContador.setText("Mostrando " + visibles + " de " + total + " libros");
     }
 
-    public MenuItem getItemNuevoLibro() { return itemNuevoLibro; }
-    public MenuItem getItemSalir() { return itemSalir; }
-    public MenuItem getItemPrestar() { return itemPrestar; }
-    public MenuItem getItemDevolver() { return itemDevolver; }
-    public MenuItem getItemAcercaDe() { return itemAcercaDe; }
-    public MenuItem getItemEliminar() { return itemEliminar; }
-    public TextField getCampoBusqueda() { return campoBusqueda; }
-    public ComboBox<String> getComboGenero() { return comboGenero; }
-    public ToggleGroup getGrupoDisponibilidad() { return grupoDisponibilidad; }
-    public RadioButton getRbTodos() { return rbTodos; }
-    public RadioButton getRbDisponibles() { return rbDisponibles; }
-    public RadioButton getRbPrestados() { return rbPrestados; }
-    public ListView<Libro> getListaLibros() { return listaLibros; }
+    /** @return opción de menú Nuevo libro */
+public MenuItem getItemNuevoLibro() { return itemNuevoLibro; }
+
+/** @return opción de menú Salir */
+public MenuItem getItemSalir() { return itemSalir; }
+
+/** @return opción de menú Prestar */
+public MenuItem getItemPrestar() { return itemPrestar; }
+
+/** @return opción de menú Devolver */
+public MenuItem getItemDevolver() { return itemDevolver; }
+
+/** @return opción de menú Acerca de */
+public MenuItem getItemAcercaDe() { return itemAcercaDe; }
+
+/** @return opción Eliminar del menú contextual */
+public MenuItem getItemEliminar() { return itemEliminar; }
+
+/** @return campo de búsqueda por título o autor */
+public TextField getCampoBusqueda() { return campoBusqueda; }
+
+/** @return desplegable de género */
+public ComboBox<String> getComboGenero() { return comboGenero; }
+
+/** @return grupo de los botones de disponibilidad */
+public ToggleGroup getGrupoDisponibilidad() { return grupoDisponibilidad; }
+
+/** @return botón de radio Todos */
+public RadioButton getRbTodos() { return rbTodos; }
+
+/** @return botón de radio Disponibles */
+public RadioButton getRbDisponibles() { return rbDisponibles; }
+
+/** @return botón de radio Prestados */
+public RadioButton getRbPrestados() { return rbPrestados; }
+
+/** @return lista de libros */
+public ListView<Libro> getListaLibros() { return listaLibros; }
 }

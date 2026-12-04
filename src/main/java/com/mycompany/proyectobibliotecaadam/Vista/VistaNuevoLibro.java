@@ -132,12 +132,27 @@ public class VistaNuevoLibro {
         return libroCreado;
     }
 
-    public Stage getDialogStage() { return dialogStage; }
-    public TextField getTxtTitulo() { return txtTitulo; }
-    public TextField getTxtAutor() { return txtAutor; }
-    public Spinner<Integer> getSpnAnio() { return spnAnio; }
-    public Spinner<Integer> getSpnPaginas() { return spnPaginas; }
-    public ComboBox<String> getCmbGenero() { return cmbGenero; }
-    public Button getBtnGuardar() { return btnGuardar; }
-    public Button getBtnCancelar() { return btnCancelar; }
+    /** @return ventana modal del diálogo */
+public Stage getDialogStage() { return dialogStage; }
+
+/** @return campo del título */
+public TextField getTxtTitulo() { return txtTitulo; }
+
+/** @return campo del autor */
+public TextField getTxtAutor() { return txtAutor; }
+
+/** @return selector del año */
+public Spinner<Integer> getSpnAnio() { return spnAnio; }
+
+/** @return selector de páginas */
+public Spinner<Integer> getSpnPaginas() { return spnPaginas; }
+
+/** @return desplegable editable de género */
+public ComboBox<String> getCmbGenero() { return cmbGenero; }
+
+/** @return botón Guardar */
+public Button getBtnGuardar() { return btnGuardar; }
+
+/** @return botón Cancelar */
+public Button getBtnCancelar() { return btnCancelar; }
 }

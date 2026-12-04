@@ -7,6 +7,7 @@ import com.mycompany.proyectobibliotecaadam.Vista.VistaPrincipal;
 import java.util.Optional;
 import javafx.collections.transformation.FilteredList;
 import javafx.scene.control.Alert;
+import javafx.stage.WindowEvent;
 import javafx.scene.control.ButtonBar;
 import javafx.scene.control.ButtonType;
 import javafx.scene.control.Toggle;
@@ -183,8 +184,10 @@ public class ControladorPrincipal {
         return true;
     }
     
-    //Relacionado con añadir libros:
-    
+    private void alCerrarVentana(WindowEvent evento) {
+    evento.consume();
+    confirmarSalida();
+}
     // Llamar a este método dentro del constructor de ControladorPrincipal:
 private void registrarEventosGenerales() {
     vista.getItemNuevoLibro().setOnAction(e -> abrirDialogoNuevoLibro());
@@ -192,10 +195,8 @@ private void registrarEventosGenerales() {
     vista.getItemAcercaDe().setOnAction(e -> mostrarAcercaDe());
 
     // Al pulsar la X de la ventana: consumimos el cierre automático y llamamos al mismo método que Salir
-    stage.setOnCloseRequest(event -> {
-        event.consume();
-        confirmarSalida();
-    });
+        // X de la ventana
+    stage.setOnCloseRequest(e -> alCerrarVentana(e));
 }
 
 // E6: abre el diálogo modal y recoge el resultado
