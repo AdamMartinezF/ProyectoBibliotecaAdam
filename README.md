@@ -8,12 +8,15 @@ Aplicación que simula el funcionamiento de una biblioteca en Java y JavaFX usan
 
 1. Ventana principal con filtros aplicados:
 Buscando solo un autor:
+
 <img width="672" height="431" alt="image" src="https://github.com/user-attachments/assets/4b666c2b-7dda-4f1c-85b0-ba7284ba15be" />
 
 Buscando solo por genero:
+
 <img width="676" height="435" alt="image" src="https://github.com/user-attachments/assets/69ddfdae-f452-4d0f-8f4e-c444321cb5a8" />
 
 Buscando por disponibilidad:
+
 <img width="670" height="432" alt="image" src="https://github.com/user-attachments/assets/0bae7b07-72c8-40e0-b9ff-bf002a248a77" />
 
 
@@ -27,6 +30,7 @@ Buscando por disponibilidad:
    <img width="190" height="199" alt="image" src="https://github.com/user-attachments/assets/77536309-22a6-4d89-ab63-405e021e6df9" />
 
    Cuando falta algun dato:
+   
    <img width="670" height="403" alt="image" src="https://github.com/user-attachments/assets/ce9d76a2-8059-45f1-91fe-d79677bdc300" />
 
 
